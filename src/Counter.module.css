@@ -1,0 +1,42 @@
+/* Counter.module.css */
+.card {
+  text-align: center;
+  padding: 40px;
+  background-color: #f4f4f4;
+  border-radius: 12px;
+  margin: 20px auto;
+  width: 300px;
+}
+
+.number {
+  color: #222;
+  font-size: 50px;
+}
+
+
+.btn1 {
+  padding: 15px 20px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  background-color: red;
+}
+
+.btn2 {
+  padding: 15px 20px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  background-color: gray;
+}
+
+.btn3 {
+  padding: 15px 20px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  background-color: green;
+}
